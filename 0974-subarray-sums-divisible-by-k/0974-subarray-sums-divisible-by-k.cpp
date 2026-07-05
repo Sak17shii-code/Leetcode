@@ -13,14 +13,9 @@ public:
                 remain = remain + k;
             }
             res = res + f[remain];
-            f[remain]++;
-
+            f[remain]++ ;
         }
-     
             return res;
-           
-
-
         }
 
 
